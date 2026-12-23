@@ -1,2 +1,3 @@
 # tempo
-iOS workout, interval &amp; GPS run tracker with cloud sync (Swift, SwiftUI, Vapor)
+
+Android workout, interval & GPS run tracker with cloud sync (Kotlin, Jetpack Compose, Vapor, PostgreSQL)
